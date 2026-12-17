@@ -1,0 +1,124 @@
+
+    :root {
+      --ink: #26241f;
+      --paper: #f3efe6;
+      --sage: #9d9b83;
+      --clay: #bc9a7b;
+      --line: rgba(38, 36, 31, 0.14);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+     
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    nav {
+      height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 5vw;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .brand {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 20px;
+      letter-spacing: 0.28em;
+    }
+
+    nav a {
+      color: var(--ink);
+      text-decoration: none;
+      font-size: 12px;
+      letter-spacing: 0.16em;
+      margin-left: 28px;
+    }
+
+    .hero {
+      min-height: calc(100vh - 76px);
+      display: grid;
+      grid-template-columns: 42% 58%;
+    }
+
+    .copy {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 8vw 6vw;
+    }
+
+    .eyebrow {
+      color: #77745f;
+      font-size: 11px;
+      letter-spacing: 0.26em;
+      text-transform: uppercase;
+      margin-bottom: 24px;
+    }
+
+    h1 {
+      max-width: 520px;
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(54px, 6vw, 92px);
+      line-height: 0.96;
+      font-weight: 400;
+      letter-spacing: -0.04em;
+    }
+
+    .copy p {
+      max-width: 420px;
+      margin: 32px 0;
+      line-height: 1.8;
+      font-size: 15px;
+      color: #625f55;
+    }
+
+    .button {
+      width: fit-content;
+      color: var(--ink);
+      border-bottom: 1px solid var(--ink);
+      text-decoration: none;
+      font-size: 12px;
+      letter-spacing: 0.16em;
+      padding-bottom: 8px;
+    }
+
+    .visual {
+      position: relative;
+      overflow: hidden;
+      background:
+        linear-gradient(135deg, transparent 0 48%, rgba(255,255,255,.12) 48% 49%, transparent 49%),
+        #9d9b83;
+    }
+
+    .frame {
+      position: absolute;
+      width: 62%;
+      height: 68%;
+      left: 18%;
+      bottom: 0;
+      background: #ded5c4;
+      border-radius: 48% 48% 0 0;
+      box-shadow: 0 20px 60px rgba(38,36,31,.12);
+    }
+
+
+    @media (max-width: 760px) {
+      nav { height: 64px; }
+      nav a { display: none; }
+      .hero {
+        min-height: calc(100vh - 64px);
+        grid-template-columns: 1fr;
+      }
+      .copy {
+        min-height: 48vh;
+        padding: 48px 7vw;
+      }
+      h1 { font-size: 58px; }
+      .visual { min-height: 52vh; }
+    }

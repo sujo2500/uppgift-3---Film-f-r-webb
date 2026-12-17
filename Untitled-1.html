@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JAPANDI — Quiet Living</title>
+  <style>
+    :root {
+      --ink: #26241f;
+      --paper: #f3efe6;
+      --sage: #9d9b83;
+      --clay: #bc9a7b;
+      --line: rgba(38, 36, 31, 0.14);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    nav {
+      height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 5vw;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .brand {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 20px;
+      letter-spacing: 0.28em;
+    }
+
+    nav a {
+      color: var(--ink);
+      text-decoration: none;
+      font-size: 12px;
+      letter-spacing: 0.16em;
+      margin-left: 28px;
+    }
+
+    .hero {
+      min-height: calc(100vh - 76px);
+      display: grid;
+      grid-template-columns: 42% 58%;
+    }
+
+    .copy {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 8vw 6vw;
+    }
+
+    .eyebrow {
+      color: #77745f;
+      font-size: 11px;
+      letter-spacing: 0.26em;
+      text-transform: uppercase;
+      margin-bottom: 24px;
+    }
+
+    h1 {
+      max-width: 520px;
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(54px, 6vw, 92px);
+      line-height: 0.96;
+      font-weight: 400;
+      letter-spacing: -0.04em;
+    }
+
+    .copy p {
+      max-width: 420px;
+      margin: 32px 0;
+      line-height: 1.8;
+      font-size: 15px;
+      color: #625f55;
+    }
+
+    .button {
+      width: fit-content;
+      color: var(--ink);
+      border-bottom: 1px solid var(--ink);
+      text-decoration: none;
+      font-size: 12px;
+      letter-spacing: 0.16em;
+      padding-bottom: 8px;
+    }
+
+    .visual {
+      position: relative;
+      overflow: hidden;
+      background:
+        linear-gradient(135deg, transparent 0 48%, rgba(255,255,255,.12) 48% 49%, transparent 49%),
+        #9d9b83;
+    }
+
+    .frame {
+      position: absolute;
+      width: 62%;
+      height: 68%;
+      left: 18%;
+      bottom: 0;
+      background: #ded5c4;
+      border-radius: 48% 48% 0 0;
+      box-shadow: 0 20px 60px rgba(38,36,31,.12);
+    }
+
+    .vase {
+      position: absolute;
+      width: 15%;
+      height: 38%;
+      left: 41.5%;
+      bottom: 9%;
+      border-radius: 45% 45% 18% 18%;
+      background: #b89a7a;
+    }
+
+    .vase::before {
+      content: "";
+      position: absolute;
+      width: 38%;
+      height: 28%;
+      left: 31%;
+      top: -18%;
+      background: #b89a7a;
+      border-radius: 50%;
+    }
+
+    .stem {
+      position: absolute;
+      width: 2px;
+      height: 35%;
+      left: 49%;
+      bottom: 43%;
+      background: #57594a;
+      transform-origin: bottom;
+      transform: rotate(-8deg);
+    }
+
+    .stem::before,
+    .stem::after {
+      content: "";
+      position: absolute;
+      width: 74px;
+      height: 42px;
+      border: 2px solid #57594a;
+      border-width: 2px 0 0 2px;
+      border-radius: 100% 0 0 0;
+      top: 22%;
+      left: -72px;
+      transform: rotate(-18deg);
+    }
+
+    .stem::after {
+      top: 8%;
+      left: 0;
+      transform: scaleX(-1) rotate(-18deg);
+    }
+
+    @media (max-width: 760px) {
+      nav { height: 64px; }
+      nav a { display: none; }
+      .hero {
+        min-height: calc(100vh - 64px);
+        grid-template-columns: 1fr;
+      }
+      .copy {
+        min-height: 48vh;
+        padding: 48px 7vw;
+      }
+      h1 { font-size: 58px; }
+      .visual { min-height: 52vh; }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="brand">Video uppgift 3.1</div>
+
+  </nav>
+
+  <main class="hero">
+    <section class="copy">
+      <div class="eyebrow">Susan johansson · 2026</div>
+      <h1>Video</h1>
+      <p><strong>Slutsatser:</strong> Av denna uppgiften har jag lärt mig olika sätt att filma för att skapa en intressant video.<br>
+      Att filma från olika vinklar och nära skapar en mer intressant video. Det har varit kul och lärorikt.
+    Det som gått dåligt har varit själva klippningen av filmerna. Det kunde frustrera mig att inte lyckas få ihop det snyggt.<br>
+  Och det tog mig många försök att lyckas få något jag kände mig nöjd med. Tror absolut att det kunde<br>
+blivit bättre filmat. Jag har lärt mig hur man lägger upp video på hemsida genom video-tagg. Hur man omformaterar en fil till annat format.<br>
+Detta hade också kunnat bli bättre då det tog väldigt lång tid för mig att genom Handbrake få filen i annat format, kvaliten blev inte bra <br>
+filen blev väldigt stor ändå och jag kände att det tillslut bara fick vara så.</p>
+<p><strong>Utrustning:</strong> Jag har endast använt mig utav mobiltelefon och stativ. Jag använde Clipchamp och Handbrake programmen för att klippa, omformatera videon.</p>
+<p><strong>Tillgänglighet:</strong> Jag gjorde filmen tillgänglig genom att lägga till undertexter till filmen</p>
+
+    </section>
+
+    <video width="600" controls>
+        <source src="Momentofstillness.webm" type="video/webm">
+        <source src="MomentOfStillness (2)(1).mp4" type="video/mp4">
+        Your browser does not support the video tag.
+        </video>
+  </main>
+</body>
+</html>
